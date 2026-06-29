@@ -1,0 +1,38 @@
+body{
+    font-family:Arial;
+    background:#f4f4f4;
+    margin:30px;
+}
+
+h1{
+    text-align:center;
+}
+
+input,textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+
+button{
+    background:blue;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    cursor:pointer;
+}
+
+.post{
+    background:white;
+    padding:15px;
+    margin-top:20px;
+    border-radius:10px;
+}
+
+.comment{
+    margin-top:10px;
+}
+
+.comment input{
+    width:70%;
+}
